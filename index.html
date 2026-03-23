@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Operaciones</title>
+</head>
+<body>
+
+<h2>Operaciones</h2>
+
+<input type="text" id="n1" placeholder="Número 1"><br><br>
+<input type="text" id="n2" placeholder="Número 2"><br><br>
+
+<button onclick="suma()">Suma</button>
+<button onclick="resta()">Resta</button>
+<button onclick="division()">División</button>
+<button onclick="expo()">Exponente</button>
+
+<p id="res"></p>
+
+<script>
+
+function suma(){
+    var a = document.getElementById("n1").value;
+    var b = document.getElementById("n2").value;
+
+    var r = parseFloat(a) + parseFloat(b);
+    document.getElementById("res").innerHTML = r;
+}
+
+function resta(){
+    var a = document.getElementById("n1").value;
+    var b = document.getElementById("n2").value;
+
+    var r = a - b;
+    document.getElementById("res").innerHTML = r;
+}
+
+function division(){
+    var a = document.getElementById("n1").value;
+    var b = document.getElementById("n2").value;
+
+    var r = a / b;
+    document.getElementById("res").innerHTML = r;
+}
+
+function expo(){
+    var a = document.getElementById("n1").value;
+    var b = document.getElementById("n2").value;
+
+    var r = a ** b;
+    document.getElementById("res").innerHTML = r;
+}
+
+</script>
+
+</body>
+</html>
